@@ -1,63 +1,83 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="MarketAthlete brand-assets: a three-sided form draws itself in vermilion, one side for each empty shelf.">
+<img src="assets/banner.svg" width="100%" alt="MarketAthlete brand-assets: a three-sided figure draws itself in vermilion on a dark ground. Erkan's mark and colours, described from Erkan's own pages, and how to use them.">
 
 # MarketAthlete: brand-assets
 
-*Three empty shelves, kept for a logo, photographs and artwork that are Erkan's to bring, or not.*
+*Erkan's mark and colours, described from Erkan's own pages, and the vermilion these pages wear.*
 
-![Holds](https://img.shields.io/badge/Holds-nothing_yet-d63c1a?style=flat-square)
-![Status](https://img.shields.io/badge/Status-kept_ready-4f170b?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-a32e14?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-guidelines_·_colours-d63c1a?style=flat-square)
+![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-none-4f170b?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--02-a32e14?style=flat-square)
 ![For](https://img.shields.io/badge/For-Erkan-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** MarketAthlete › `brand-assets` · public · `main` is the working branch
 
 </div>
 
-> **A draft, and not legal advice.** The wording here follows a shape other homes in the lab's care use. No lawyer
-> has reviewed it, and it says nothing on Erkan's behalf.
+> **A gift, and a draft.** A friend in Erkan's community set this shelf up for Erkan as a gift, and looks after it
+> until Erkan wants the keys. Erkan decides what stays. Not legal advice: no lawyer has reviewed it, and it says
+> nothing on Erkan's behalf.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A place being kept. It holds no logo, no photograph and no artwork of Erkan's. The shelves are empty on purpose.
-2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Erkan. It asks for nothing.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet.
+1. <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> **What this is.** A brand shelf for Market Athlete, the name Erkan publishes under. [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) describes Erkan's mark, the colours measured from it, and the vermilion tone the house and these pages wear.
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Erkan, and anyone making something for Market Athlete with Erkan's yes.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). For the mark itself, go to Erkan's own pages: [YouTube @marketathlete](https://www.youtube.com/@marketathlete) and [X @market_athlete](https://x.com/market_athlete).
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
 ```
 brand-assets/
 ├── README.md              ← you are here
-├── BRAND-GUIDELINES.md    ← there are no marks yet, so there is no guidance yet
-├── TRADEMARKS.md          ← no mark is claimed
-├── LICENSE                ← what the licences cover, and what stays outside them
-├── PROVENANCE.md          ← each file, where it came from and when
+├── BRAND-GUIDELINES.md    ← the mark, the colours, the tone; how to use them and not
+├── TRADEMARKS.md          ← Market Athlete, the name and the mark, is Erkan's
+├── LICENSE                ← what the licences cover, and what stays Erkan's alone
+├── PROVENANCE.md          ← every picture here, and each piece of Erkan's that was looked at
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
 ├── logo/                  ← empty
 ├── photos/                ← empty
 ├── art/                   ← empty
-├── banner/                ← one banner the lab drew, a placeholder
+├── banner/                ← one banner drawn in the house's vermilion, not Erkan's mark
 └── assets/                ← this page's own banner and icons
 ```
 
-The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is Erkan's, and none is a logo.
+## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colours, at a glance
 
-## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be Erkan's
+| | Hex | What it is |
+|---|---|---|
+| ![3bc0df](https://img.shields.io/badge/%20-%20-3bc0df?style=flat-square) | `#3bc0df` | Erkan's cyan: the ring of the mark, and the three words on the banner (measured) |
+| ![d43648](https://img.shields.io/badge/%20-%20-d43648?style=flat-square) | `#d43648` | Erkan's red: two of the rising bars in the mark (measured) |
+| ![d63c1a](https://img.shields.io/badge/%20-%20-d63c1a?style=flat-square) | `#d63c1a` | vermilion, the tone of the house and of these pages. It answers the red bars; it is not Erkan's colour |
+| ![4f170b](https://img.shields.io/badge/%20-%20-4f170b?style=flat-square) | `#4f170b` | the tone's deep shade |
 
-Anything Erkan ever places here is Erkan's alone. It sits outside this repository's licences, and nobody may reuse it without Erkan's word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
+The rest, and how they are used, are in [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
 
-## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colour on these pages
+## <img src="assets/icons/lock.svg" width="24" height="24" alt=""> No file of Erkan's is on these shelves
 
-These pages wear a vermilion the lab chose, so the home has a colour while it waits: `d63c1a`, `4f170b`, `a32e14`, `feece7`. It is not a brand colour and it decides nothing. It can change in an afternoon.
+This shelf describes, and copies nothing: `logo/`, `photos/` and `art/` are empty. Where the house shows a picture of
+Erkan's, it is a web-size copy fetched from Erkan's own page, and that copy and its row live in the site's own
+repository. [`PROVENANCE.md`](PROVENANCE.md) lists each piece that was looked at here, the page it is on, and the
+date.
+
+Anything of Erkan's that arrives here is Erkan's alone. It sits outside this repository's licences, and nobody may
+reuse it without Erkan's word ([`LICENSE`](LICENSE)). A helper never decides what is shown in public: a person does,
+in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
+
+## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> Two spellings, one name
+
+Market Athlete, in two words, is the name. `MarketAthlete`, in one, is only this home's address on GitHub, where an
+address cannot hold a space.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> Who keeps it
 
-Christopher W (@drasticstatic) is the second owner, with his helpers Alfred (Claude Code) and Littlebird. That is a spare key, so the place never depends on one person.
+An owner's seat is kept for Erkan. The friend who set this home up looks after it until Erkan wants the keys, with two
+AI helpers, Claude Code and Littlebird, and stays afterwards as a second owner: a spare key, so the place never
+depends on one person.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
-Noticed something? Open an [issue](../../issues) or a pull request against `main`. Christopher reads them, and a person with the role merges with a merge commit. Not on GitHub? One message to Christopher is enough.
+Noticed something? Open an [issue](../../issues) or a pull request against `main`. The friend who looks after this home reads them, Erkan decides what the brand says, and a person with the role merges with a merge commit.
 
 <sub>This front door follows the living [README standard](https://github.com/drasticstatic/my-template/blob/main/README-STANDARD.md). Copy it, improve it. What each licence covers is in [`LICENSE`](LICENSE). Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>.</sub>
