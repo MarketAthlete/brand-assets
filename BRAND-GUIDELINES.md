@@ -67,7 +67,7 @@ what would be written by hand on a board. Both are the house's stand-ins, not Er
 
 - Link to Erkan's own pages for the real thing: [YouTube @marketathlete](https://www.youtube.com/@marketathlete),
   [X @market_athlete](https://x.com/market_athlete), [Instagram @market.athlete](https://www.instagram.com/market.athlete/).
-- Write the name as **Market Athlete**, two words, and the three words in Erkan's own order: Precision. Patience.
+- Write the name as **Market Athlete**, two words, and the three words in the order on Erkan's banner: Precision. Patience.
   Execution.
 - Use the vermilion to make a page feel like this house, and keep the cyan small.
 - Say plainly that a drawn chart is a drawing and not market data.
