@@ -4,7 +4,7 @@ The rulebook for every AI helper working here: Claude Code, Codex, Cursor, Copil
 
 **House:** `MarketAthlete`, the home on GitHub of Erkan, who publishes as Market Athlete · **Kept for:** Erkan, with an owner's seat kept ready · **Technical steward:** the second owner (`@drasticstatic`), who looks after this home for Erkan · **Working branch:** `main`, by a branch and a pull request
 
-This is the shelf for Erkan's look. Today it describes Erkan's own mark and colours, as Erkan's own pages show them, and the vermilion these pages wear. Its three shelves hold no file of Erkan's. It is for Erkan, and for anyone who needs to know what may be used and how. What goes on a shelf as Erkan's is Erkan's to bring and to approve.
+This is the shelf for Erkan's look. Today it holds Erkan's mark in `logo/`, restored sharp from Erkan's own channel picture, and describes Erkan's colours, as Erkan's own pages show them, and the vermilion these pages wear. `photos/` and `art/` hold nothing yet. It is for Erkan, and for anyone who needs to know what may be used and how. What goes on a shelf as Erkan's is Erkan's to bring and to approve.
 
 ## Read first
 
@@ -29,7 +29,7 @@ This repository's `README.md`. Then, in this home's `ops-standard-operating-proc
 15. **Stop and ask** when you are unsure what Erkan wants, or when a guard refuses you and you cannot see why. Do not guess, and do not fill the gap.
 16. **Nothing private.** This repository is public once it is on GitHub. No path on anyone's computer, no private repository's contents, and no helper's notes go in it.
 17. **No picture without its row.** A picture of Erkan's comes only from Erkan's own pages, at web size, and arrives with a row in `PROVENANCE.md`: the page it came from and the date. All rights stay Erkan's, outside every licence here.
-18. **Describe the mark, never redraw it.** No helper draws, recolours or re-letters Erkan's mark, and no banner here is one.
+18. **Use the mark as it is, never redraw it.** No helper draws, recolours, crops, animates or re-letters Erkan's mark, and no banner here is one. The copy in `logo/` is a restoration measured from Erkan's channel picture, made on 2026-12-03 at the request of the friend who looks after this home; Erkan's own file replaces it the day there is one.
 19. **The tone is vermilion** (`d63c1a`, `4f170b`, `a32e14`, `feece7`). Erkan's own cyan stays small, as the pilot light: never a ground, a panel or a headline.
 
 ## Where the words live

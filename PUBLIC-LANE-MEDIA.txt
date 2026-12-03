@@ -6,5 +6,11 @@
 # (my-template/scripts/scan-public-lane.sh, run with --media on this file) never looks for this list inside the folder
 # it reads: what is being published does not get to vouch for itself.
 #
-# No folder is listed, and no header is written: nobody has approved one, and a helper never decides one.
-# logo/, photos/ and art/ are empty. What is here and where each file came from: PROVENANCE.md.
+# A person chooses these folders; a helper never decides one. What is here and where each file came from: PROVENANCE.md.
+#
+# logo/ holds Erkan's mark, restored sharp from Erkan's own channel picture. The friend who looks after this home for
+# Erkan asked on 2026-12-03 for the mark to go on this shelf, to be seen; a helper wrote the two lines below on that
+# word. photos/ and art/ are empty, and are not listed.
+
+approved by the second owner (@drasticstatic), who looks after this home for Erkan | 2026-12-03
+logo

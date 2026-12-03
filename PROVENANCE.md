@@ -1,12 +1,14 @@
 # <img src="assets/icons/fingerprint.svg" width="28" height="28" alt=""> Provenance: where every file came from
 
-![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-none-d63c1a?style=flat-square)
+![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-the_mark,_restored-d63c1a?style=flat-square)
 ![Drawn](https://img.shields.io/badge/Drawn_by_a_script-2_banners-4f170b?style=flat-square)
 ![Read](https://img.shields.io/badge/Read_on-2026--12--02-a32e14?style=flat-square)
+![Restored](https://img.shields.io/badge/Mark_restored-2026--12--03-a32e14?style=flat-square)
 ![For](https://img.shields.io/badge/For-Erkan_and_the_helpers-64748b?style=flat-square)
 
-**No file of Erkan's is in this repository.** No logo, no photograph and no artwork has been copied in. This page
-lists every picture that is here, and every piece of Erkan's that was looked at, with the page it is on and the date.
+**One file of Erkan's is in this repository: the mark,** in `logo/`, restored from Erkan's own channel picture. No
+photograph and no artwork has been copied in. This page lists every picture that is here, and every piece of Erkan's
+that was looked at, with the page it is on and the date.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What is here today
 
@@ -15,6 +17,9 @@ lists every picture that is here, and every piece of Erkan's that was looked at,
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `assets/banner.svg` | this repository's front-door banner: a three-sided figure, in the house's vermilion | drawn by `make-banner.py` in `drasticstatic/my-template` | 2026-12-02 |
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a banner with the name Market Athlete: thin threads leave one point, in the house's vermilion | drawn by the same script | 2026-12-02 |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template (2026-11-23, and three more on 2026-12-02) and recoloured in vermilion | 2026-12-02 |
+| <img src="assets/icons/fingerprint.svg" width="16" height="16" alt=""> | `logo/market-athlete-mark.svg` | Erkan's mark as vector, in the frame of Erkan's channel picture (a black square, 900 units across). Erkan's, all rights reserved | restored from the channel picture on [YouTube @marketathlete](https://www.youtube.com/@marketathlete) (below) | 2026-12-03 |
+| <img src="assets/icons/fingerprint.svg" width="16" height="16" alt=""> | `logo/market-athlete-mark-1024.png` | the same mark, 1024 × 1024. Erkan's, all rights reserved | rendered from the SVG | 2026-12-03 |
+| <img src="assets/icons/fingerprint.svg" width="16" height="16" alt=""> | `logo/market-athlete-mark-2048.png` | the same mark, 2048 × 2048. Erkan's, all rights reserved | rendered from the SVG | 2026-12-03 |
 
 The vermilion in the banners was chosen to answer the red bars in Erkan's mark. The banners themselves contain none
 of the mark.
@@ -32,11 +37,28 @@ reserved.
 
 The colours in the guidelines were measured from the channel picture on 2026-12-02.
 
+## <img src="assets/icons/fingerprint.svg" width="24" height="24" alt=""> The mark in `logo/`: restored, not redesigned
+
+Erkan's channel picture is the only copy of the mark that Erkan's pages give. It is 900 px across and soft: blurred,
+and with the specks a compressed picture carries. On 2026-12-03 a helper (Alfred · ClaudeCodeCLI · Anthropic
+[Opus-5.5]), at the request of the friend who looks after this home, restored it as a sharp vector, so that the mark
+can be shown at any size without going soft.
+
+- **Nothing was added, moved or improved,** and no lettering was added. Every shape was measured from the channel
+  picture: the ring, the three bars, and the tick that is also an arrow. The colours are gradients fitted to the
+  picture's own. The soft shadow the tick casts on the ring is kept, because it is in the picture.
+- **How close it is.** Blurred the way the channel picture is blurred, the restoration lands on the picture's edges
+  within about 1 px (the median), and 95 % of the edge within about 2 px.
+- **The frame is the picture's own:** a black square. The PNGs were rendered from the SVG.
+- **Erkan's own file replaces these** the day there is one.
+- **All rights are Erkan's.** These files sit outside every licence here ([`LICENSE`](LICENSE),
+  [`TRADEMARKS.md`](TRADEMARKS.md)).
+
 ## <img src="assets/icons/sprout.svg" width="24" height="24" alt=""> The shelves
 
 | Folder | Holds |
 |---|---|
-| `logo/` | nothing |
+| `logo/` | Erkan's mark, restored (2026-12-03): one SVG and two PNGs |
 | `photos/` | nothing |
 | `art/` | nothing |
 

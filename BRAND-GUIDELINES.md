@@ -3,6 +3,7 @@
 ![Status](https://img.shields.io/badge/Status-draft_for_Erkan-d63c1a?style=flat-square)
 ![Described from](https://img.shields.io/badge/Described_from-Erkan%27s_own_pages-4f170b?style=flat-square)
 ![Read](https://img.shields.io/badge/Read-2026--12--02-a32e14?style=flat-square)
+![The mark](https://img.shields.io/badge/The_mark-in_logo%2F-4f170b?style=flat-square)
 ![Not legal advice](https://img.shields.io/badge/Not-legal_advice-64748b?style=flat-square)
 
 > **A gift, and a draft.** A friend in Erkan's community wrote this page by looking closely at the mark Erkan already
@@ -10,7 +11,11 @@
 > describes what is there; it decides nothing. Erkan decides what stays, and Erkan's own word on the brand always
 > beats this page.
 
-The mark itself is not in this repository. [`PROVENANCE.md`](PROVENANCE.md) says where each piece was seen.
+A sharp copy of the mark is now in [`logo/`](logo/), restored on 2026-12-03 from Erkan's own channel picture, with
+nothing added (how, in [`PROVENANCE.md`](PROVENANCE.md), which also says where each piece was seen). The day Erkan has
+an original file, that file replaces it.
+
+<p><img src="logo/market-athlete-mark.svg" width="160" height="160" alt="Erkan's mark: a cyan ring holding rising bars, two red and one cyan, with a tick that is also an arrow, on a black square."></p>
 
 ## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> The mark
 
@@ -22,6 +27,19 @@ The mark itself is not in this repository. [`PROVENANCE.md`](PROVENANCE.md) says
   of YouTube and of X, over a dim chart.
 - **The name in running text** is Market Athlete, in two words. The one-word form, `MarketAthlete`, is only an
   address: this home's on GitHub.
+
+## <img src="assets/icons/circle-check.svg" width="24" height="24" alt=""> Placing the mark
+
+Use the files in [`logo/`](logo/) as they are: the SVG wherever it can be used, a PNG where it cannot.
+
+| | Rule |
+|---|---|
+| **The ground** | The mark always sits on its own black square, the frame it came in. On a dark page the square melts into the page; on a light page it shows as a black tile, and that is right: without the black, the pale inner band of the ring disappears into a light ground. Never put the mark straight onto a photograph, a pattern or a colour. |
+| **The square stays whole** | Square corners, or corners rounded a little (at most a twentieth of the square's width). Never cut it to a circle: a circle cuts off the tip of the tick's tail. A service that shows every picture in a circle does that by itself; where you place the mark, keep the square. |
+| **Clear space** | Round the black square, keep a margin at least a tenth of its width: no words, no other picture, no edge of the page inside it. The name may sit beside the mark, outside that margin, as on Erkan's banner. |
+| **Smallest size** | 24 px across on a screen: there the two red bars still read as two. A browser tab's icon (16 px) is the one place it goes smaller. |
+| **Largest size** | Any size from the SVG. The PNGs are for places that take only a picture: 1024 px for a profile picture, 2048 px for anything larger. |
+| **Motion** | None. The mark is never animated, spun or made to glow. |
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> Erkan's colours
 
@@ -65,7 +83,8 @@ what would be written by hand on a board. Both are the house's stand-ins, not Er
 
 ## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> How to use them
 
-- Link to Erkan's own pages for the real thing: [YouTube @marketathlete](https://www.youtube.com/@marketathlete),
+- Take the mark from [`logo/`](logo/), and link to Erkan's own pages for where Erkan uses it:
+  [YouTube @marketathlete](https://www.youtube.com/@marketathlete),
   [X @market_athlete](https://x.com/market_athlete), [Instagram @market.athlete](https://www.instagram.com/market.athlete/).
 - Write the name as **Market Athlete**, two words, and the three words in the order on Erkan's banner: Precision. Patience.
   Execution.
@@ -74,7 +93,8 @@ what would be written by hand on a board. Both are the house's stand-ins, not Er
 
 ## <img src="assets/icons/triangle-alert.svg" width="20" height="20" alt=""> Please don't
 
-- Copy, redraw, stretch, recolour or re-letter the mark, or make one in its place.
+- Redraw, stretch, crop, recolour, re-letter or animate the mark, or make one in its place. Use the files in
+  `logo/` as they are.
 - Put the mark, or the name, on anything that is not Erkan's, or on anything that suggests Erkan endorses it.
 - Treat a banner on these pages as Erkan's logo. A script drew them.
 - Draw candles in red and green on these pages. Here they are hollow and filled, so the tone never reads as a losing

@@ -8,7 +8,8 @@
 - **`MarketAthlete`**, in one word, is only this home's address on GitHub. It is Erkan's as well.
 - **No registration is claimed** in these files. This page says whose the names are; it does not say they are
   registered anywhere.
-- **No copy of the mark is in this repository.** [`PROVENANCE.md`](PROVENANCE.md) lists what was seen, and where.
+- **One copy of the mark is in this repository,** in `logo/`: restored from Erkan's own channel picture on
+  2026-12-03, and Erkan's like the original. [`PROVENANCE.md`](PROVENANCE.md) lists what was seen, and where.
 - **The banners here** were drawn by a script, in a vermilion chosen to answer the red bars in Erkan's mark. They are
   not Erkan's logo and not marks.
 - Please do not suggest that Erkan or Market Athlete endorses, sponsors or is part of your project.

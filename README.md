@@ -5,11 +5,11 @@
 
 # MarketAthlete: brand-assets
 
-*Erkan's mark and colours, described from Erkan's own pages, and the vermilion these pages wear.*
+*Erkan's mark, a sharp copy restored from Erkan's own channel picture; Erkan's colours, described from Erkan's own pages; and the vermilion these pages wear.*
 
-![Holds](https://img.shields.io/badge/Holds-guidelines_·_colours-d63c1a?style=flat-square)
-![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-none-4f170b?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--02-a32e14?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-the_mark_·_guidelines_·_colours-d63c1a?style=flat-square)
+![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-the_mark-4f170b?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--03-a32e14?style=flat-square)
 ![For](https://img.shields.io/badge/For-Erkan-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** MarketAthlete › `brand-assets` · public · `main` is the working branch
@@ -22,9 +22,9 @@
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> **What this is.** A brand shelf for Market Athlete, the name Erkan publishes under. [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) describes Erkan's mark, the colours measured from it, and the vermilion tone the house and these pages wear.
+1. <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> **What this is.** A brand shelf for Market Athlete, the name Erkan publishes under. [`logo/`](logo/) holds a sharp copy of Erkan's mark. [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) describes the mark, how to place it, the colours measured from it, and the vermilion tone the house and these pages wear.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Erkan, and anyone making something for Market Athlete with Erkan's yes.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). For the mark itself, go to Erkan's own pages: [YouTube @marketathlete](https://www.youtube.com/@marketathlete) and [X @market_athlete](https://x.com/market_athlete).
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md), then take the mark from [`logo/`](logo/) as it is. Erkan's own pages show it where Erkan uses it: [YouTube @marketathlete](https://www.youtube.com/@marketathlete) and [X @market_athlete](https://x.com/market_athlete).
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
@@ -35,8 +35,8 @@ brand-assets/
 ├── TRADEMARKS.md          ← Market Athlete, the name and the mark, is Erkan's
 ├── LICENSE                ← what the licences cover, and what stays Erkan's alone
 ├── PROVENANCE.md          ← every picture here, and each piece of Erkan's that was looked at
-├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
-├── logo/                  ← empty
+├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/
+├── logo/                  ← Erkan's mark: one SVG, and PNGs at 1024 and 2048 px
 ├── photos/                ← empty
 ├── art/                   ← empty
 ├── banner/                ← one banner drawn in the house's vermilion, not Erkan's mark
@@ -54,12 +54,20 @@ brand-assets/
 
 The rest, and how they are used, are in [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md).
 
-## <img src="assets/icons/lock.svg" width="24" height="24" alt=""> No file of Erkan's is on these shelves
+## <img src="assets/icons/lock.svg" width="24" height="24" alt=""> One file of Erkan's is on these shelves: the mark
 
-This shelf describes, and copies nothing: `logo/`, `photos/` and `art/` are empty. Where the house shows a picture of
-Erkan's, it is a web-size copy fetched from Erkan's own page, and that copy and its row live in the site's own
-repository. [`PROVENANCE.md`](PROVENANCE.md) lists each piece that was looked at here, the page it is on, and the
+[`logo/`](logo/) holds Erkan's mark, restored sharp on 2026-12-03 from Erkan's own channel picture, the only copy
+Erkan's pages give. Nothing was added to it, moved or recoloured. The day Erkan has an original file, that file
+replaces these. `photos/` and `art/` are empty. Where the house shows another picture of Erkan's, it is a web-size
+copy fetched from Erkan's own page, and that copy and its row live in the site's own repository.
+[`PROVENANCE.md`](PROVENANCE.md) lists every file here, each piece that was looked at, the page it is on, and the
 date.
+
+| `logo/` | What it is |
+|---|---|
+| [`market-athlete-mark.svg`](logo/market-athlete-mark.svg) | the mark as vector, on its black square: sharp at any size |
+| [`market-athlete-mark-1024.png`](logo/market-athlete-mark-1024.png) | 1024 × 1024, for a profile picture |
+| [`market-athlete-mark-2048.png`](logo/market-athlete-mark-2048.png) | 2048 × 2048, the largest |
 
 Anything of Erkan's that arrives here is Erkan's alone. It sits outside this repository's licences, and nobody may
 reuse it without Erkan's word ([`LICENSE`](LICENSE)). A helper never decides what is shown in public: a person does,
