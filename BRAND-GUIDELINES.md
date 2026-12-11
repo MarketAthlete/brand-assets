@@ -39,7 +39,7 @@ Use the files in [`logo/`](logo/) as they are: the SVG wherever it can be used, 
 | **Clear space** | Round the black square, or round the ring of the clear mark, keep a margin at least a tenth of its width: no words, no other picture, no edge of the page inside it. The name may sit beside the mark, outside that margin, as on Erkan's banner. |
 | **Smallest size** | 24 px across on a screen: there the two red bars still read as two. A browser tab's icon (16 px) is the one place it goes smaller. |
 | **Largest size** | Any size from the SVG. The PNGs are for places that take only a picture: 1024 px for a profile picture, 2048 px for anything larger. |
-| **Motion** | None. The mark is never animated, spun or made to glow. |
+| **Motion** | None. The mark is never animated or spun, and it is not made to glow, with one exception since Dec 11, 2026: in Erkan's own house, by night (the Asia scheme), the mark on its black square is lit like a neon sign. The light is still, each colour keeps its own, and nothing else about the mark changes. Nowhere else. |
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> Erkan's colours
 
