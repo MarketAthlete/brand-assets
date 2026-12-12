@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-the_mark_·_guidelines_·_colours-d63c1a?style=flat-square)
 ![Files of Erkan's](https://img.shields.io/badge/Files_of_Erkan%27s-the_mark-4f170b?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--03-a32e14?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--08-a32e14?style=flat-square)
 ![For](https://img.shields.io/badge/For-Erkan-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** MarketAthlete › `brand-assets` · public · `main` is the working branch
@@ -37,6 +37,7 @@ brand-assets/
 ├── PROVENANCE.md          ← every picture here, and each piece of Erkan's that was looked at
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: logo/
 ├── logo/                  ← Erkan's mark: one SVG, and PNGs at 1024 and 2048 px
+│   └── clear/             ← the same mark with no ground: one SVG, and PNGs at 1024, 256 and 64 px
 ├── photos/                ← empty
 ├── art/                   ← empty
 ├── banner/                ← one banner drawn in the house's vermilion, not Erkan's mark
@@ -68,6 +69,8 @@ date.
 | [`market-athlete-mark.svg`](logo/market-athlete-mark.svg) | the mark as vector, on its black square: sharp at any size |
 | [`market-athlete-mark-1024.png`](logo/market-athlete-mark-1024.png) | 1024 × 1024, for a profile picture |
 | [`market-athlete-mark-2048.png`](logo/market-athlete-mark-2048.png) | 2048 × 2048, the largest |
+| [`clear/market-athlete-mark-clear.svg`](logo/clear/market-athlete-mark-clear.svg) | the same mark with its black square taken away, so it sits on any plain ground: the foot of a printed page, a profile picture, a light or a dark page |
+| [`clear/market-athlete-mark-clear-1024.png`](logo/clear/market-athlete-mark-clear-1024.png), [`-256`](logo/clear/market-athlete-mark-clear-256.png), [`-64`](logo/clear/market-athlete-mark-clear-64.png) | the clear mark as pictures, with a clear ground, at 1024, 256 and 64 px |
 
 Anything of Erkan's that arrives here is Erkan's alone. It sits outside this repository's licences, and nobody may
 reuse it without Erkan's word ([`LICENSE`](LICENSE)). A helper never decides what is shown in public: a person does,

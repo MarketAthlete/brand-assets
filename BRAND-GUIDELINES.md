@@ -34,12 +34,12 @@ Use the files in [`logo/`](logo/) as they are: the SVG wherever it can be used, 
 
 | | Rule |
 |---|---|
-| **The ground** | The mark always sits on its own black square, the frame it came in. On a dark page the square melts into the page; on a light page it shows as a black tile, and that is right: without the black, the pale inner band of the ring disappears into a light ground. Never put the mark straight onto a photograph, a pattern or a colour. |
+| **The ground** | The mark comes in two forms. **On its black square** (`logo/`), the frame it came in and the way Erkan's channel shows it. **Clear** (`logo/clear/`, 2026-12-08), with the square taken away and nothing else changed, for places where a black tile would stand out: the foot of a printed page, a profile picture, a small icon. On a dark page the two look the same. On white the clear mark still reads (the outer ring, the bars and the tick all hold), but the pale inner band of the ring goes quiet; where that band matters, use the black square. Never put either form straight onto a photograph, a pattern or a colour. |
 | **The square stays whole** | Square corners, or corners rounded a little (at most a twentieth of the square's width). Never cut it to a circle: a circle cuts off the tip of the tick's tail. A service that shows every picture in a circle does that by itself; where you place the mark, keep the square. |
-| **Clear space** | Round the black square, keep a margin at least a tenth of its width: no words, no other picture, no edge of the page inside it. The name may sit beside the mark, outside that margin, as on Erkan's banner. |
+| **Clear space** | Round the black square, or round the ring of the clear mark, keep a margin at least a tenth of its width: no words, no other picture, no edge of the page inside it. The name may sit beside the mark, outside that margin, as on Erkan's banner. |
 | **Smallest size** | 24 px across on a screen: there the two red bars still read as two. A browser tab's icon (16 px) is the one place it goes smaller. |
 | **Largest size** | Any size from the SVG. The PNGs are for places that take only a picture: 1024 px for a profile picture, 2048 px for anything larger. |
-| **Motion** | None. The mark is never animated, spun or made to glow. |
+| **Motion** | None. The mark is never animated or spun, and it is not made to glow, with one exception since Dec 11, 2026: in Erkan's own house, by night (the Asia scheme), the mark on its black square is lit like a neon sign. The light is still, each colour keeps its own, and nothing else about the mark changes. Nowhere else. |
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> Erkan's colours
 
